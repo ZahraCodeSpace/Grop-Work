@@ -1,0 +1,20 @@
+{
+  "name": "group_work",
+  "version": "1.0.0",
+  "description": "https://poria-dev.github.io/Group_work/src",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/poria-dev/Group_work.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/poria-dev/Group_work/issues"
+  },
+  "homepage": "https://github.com/poria-dev/Group_work#readme"
+}
